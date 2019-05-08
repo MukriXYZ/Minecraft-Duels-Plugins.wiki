@@ -3,16 +3,16 @@ Minecraft Duels Plugins is tested on 1.8.9 Spigot server.
 ## How to setup?
 Drag and drop the .jar to your plugins folder. Start your server and then follow the instructions below.
 
-1. /duels addarena <name>
-2. /duels settings <name>
+1. /duels addarena name
+2. /duels settings name
 3. The GUI will guide you.
 
 OR
 
-1. /duels addarena <name>
-2. /duels setspawn <name>
-3. /duels setspawn1 <name>
-4. /duels setspawn2 <name>
+1. /duels addarena name
+2. /duels setspawn name
+3. /duels setspawn1 name
+4. /duels setspawn2 name
 5. Done! Now you can join the arena.
 
 ## Permissions
