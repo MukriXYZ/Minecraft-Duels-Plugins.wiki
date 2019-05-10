@@ -21,6 +21,7 @@ OR
 | `/duels` | duels.players | Opens up the Map Selector GUI |
 | `/duels join <arena>` | duels.players | Join an arena |
 | `/deuls leave` | duels.players | Leave the current game |
+| `/duels top` | duels.players | Display top 3 players |
 | `/duels reload` | duels.admin | Reload all the .yml files |
 | `/duels addarena <name>` | duels.admin | Add a new arena |
 | `/duels delarena <name>` | duels.admin | Remove arena |
